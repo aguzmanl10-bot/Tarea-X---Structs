@@ -1,0 +1,2 @@
+# Tarea X - Structs
+MASCOTAS 
